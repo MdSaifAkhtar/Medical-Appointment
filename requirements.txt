@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+httpx
+pydantic
+python-dotenv
+transformers
+sentence-transformers
+chromadb
+faiss-cpu
+pytest
+typing-extensions
